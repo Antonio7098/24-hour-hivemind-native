@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "opencode-anthropic-auth": "0.0.13",
+    "opencode-antigravity-auth": "1.6.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sessionId": "session-1772388530445",
+  "status": "completed",
+  "startedAt": "2026-03-01T18:08:50.445924",
+  "completedAt": "2026-03-01T18:18:31.052757",
+  "runs": [
+    {
+      "id": "T1-001-1772388530447",
+      "item_id": "T1-001",
+      "item": {
+        "id": "T1-001",
+        "target": "Build hivemind release binary and validate CLI contracts version help json output and runtime health for opencode/native modes",
+        "priority": "P1 High",
+        "risk": "High",
+        "status": "\u2610 Not Started",
+        "tier": "Tier 1: Foundation Build And Core Invariants (Simple)"
+      },
+      "status": "failed",
+      "stage": "processing",
+      "attempt": 0,
+      "max_attempts": 4,
+      "started_at": "2026-03-01T18:08:50.455011",
+      "completed_at": "2026-03-01T18:18:31.032056",
+      "duration_ms": 580577,
+      "error": "Stage 'run_agent' failed: Agent exited with code -2",
+      "pid": 562575,
+      "run_dir": "/home/antonio/programming/Hivemind/24-hour-hivemind-native/runs/tier_1_foundation_build_and_core_invariants_simple/T1-001",
+      "log_path": "/home/antonio/programming/Hivemind/24-hour-hivemind-native/runs/tier_1_foundation_build_and_core_invariants_simple/T1-001/results/agent-T1-001-1772388530452.log",
+      "output_length": 0
+    }
+  ],
+  "summary": {
+    "session_id": "session-1772388530445",
+    "status": "completed",
+    "total": 1,
+    "pending": 0,
+    "active": 0,
+    "completed": 0,
+    "failed": 1,
+    "timeout": 0
+  }
+}
